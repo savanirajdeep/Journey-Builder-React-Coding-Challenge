@@ -1,0 +1,67 @@
+.form-list {
+  padding: 20px;
+  background: #f5f5f5;
+  border-right: 1px solid #ddd;
+  min-width: 250px;
+  max-width: 300px;
+}
+
+.form-list h2 {
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  font-weight: 600;
+  color: #333;
+}
+
+.form-list-items {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.form-list-item {
+  padding: 12px;
+  margin-bottom: 8px;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.form-list-item:hover {
+  border-color: #4a90e2;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.form-list-item.selected {
+  border-color: #4a90e2;
+  background: #e8f4fd;
+}
+
+.form-list-item-header {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.form-icon {
+  font-size: 16px;
+}
+
+.form-name {
+  font-weight: 500;
+  color: #333;
+}
+
+.form-list-item-meta {
+  font-size: 12px;
+  color: #666;
+  margin-left: 24px;
+}
+
+.dependencies {
+  margin-left: 8px;
+}
+
